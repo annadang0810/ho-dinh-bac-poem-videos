@@ -46,8 +46,9 @@ PH = {k: load(k) for k in CROPS}
 def kenburns(name, u, direction=1):
     """u in 0..1 -> a slowly zooming and panning 1080x1920 view of the photo"""
     im = PH[name]; z = 1.0 + (ZOOM - 1.0) * (u if direction > 0 else 1 - u)
-    w, h = W * ZOOM / z, H * ZOOM / z
+    w, h = im.width / z, im.height / z
     cx = im.width / 2 + (u - 0.5) * 30 * direction; cy = im.height / 2 - (u - 0.5) * 40
+    cx = min(max(cx, w / 2), im.width - w / 2); cy = min(max(cy, h / 2), im.height - h / 2)   # keep the window inside the photo
     box = (cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2)
     return np.asarray(im.resize((W, H), Image.BILINEAR, box=box)).astype(np.float32)
 
