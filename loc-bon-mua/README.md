@@ -46,7 +46,9 @@ Lộc bốn mùa em có cả trong anh.
 
 The recording is noisy (room noise around -45 dB), so the pauses were found on speech-band energy (250–3500 Hz). The four lines start at 22.4, 25.7, 29.2 and 33.2 s in the recording. The whole recording [0.3, 38.0] s is kept and starts at video t = 0.8 s.
 
-**Noise:** Hà Hồ heard too much background noise in the first version. The voice is now cleaned with RNNoise (`arnndn`, model `sh.rnnn`, downloaded from https://raw.githubusercontent.com/GregorR/rnnoise-models/master/somnolent-hogwash-2018-09-01/sh.rnnn and not committed), then a light FFT denoise and a soft gate. Noise in the pauses dropped from about -24 dB to below -50 dB.
+**Re-recording:** Hà Hồ re-recorded the poem in a quieter room (noise floor about -59 dB). The current `timing.json` follows the new take: kept [6.0, 38.6] s, lines at 22.84, 26.22, 29.74 and 33.84 s, and RNNoise at mix 0.85 because the take is already clean.
+
+**Noise (first take):** Hà Hồ heard too much background noise in the first version. The voice is now cleaned with RNNoise (`arnndn`, model `sh.rnnn`, downloaded from https://raw.githubusercontent.com/GregorR/rnnoise-models/master/somnolent-hogwash-2018-09-01/sh.rnnn and not committed), then a light FFT denoise and a soft gate. Noise in the pauses dropped from about -24 dB to below -50 dB.
 
 ```bash
 python3 music.py music.wav sao
