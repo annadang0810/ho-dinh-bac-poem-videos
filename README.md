@@ -27,5 +27,6 @@ Each folder holds one poem: `silk.py` (the scene and renderer), `music.py`, `tim
 | Mẹ chờ con | `me-cho-con/` | village base, mother at the door, memory of the southern battlefield, soldier in a dream |
 | Tiếng chim cu gáy | `tieng-chim-cu-gay/` | high-rise city with a bird cage; open rice fields, dike road, winding river |
 | Lộc bốn mùa | `loc-bon-mua/` | **Hà Hồ's own photos**: daisies, hydrangeas, chrysanthemums, autumn tree; collage at the end |
+| Về đi thu ơi | `ve-di-thu-oi/` | **Hà Hồ's own photos**: autumn park paths, crape myrtles, willow pond, big sky; moon, purple dusk, Ngâu rain, magpie bridge |
 
 The village base (house, old tree, bamboo, fields) has been used four times already. New poems should use other settings: the sea and fishing boats, a ferry landing, a mountain village, a festival, a lotus pond, a market town, a school, the city, and so on.
