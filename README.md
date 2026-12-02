@@ -11,6 +11,7 @@ Each folder holds one poem: `silk.py` (the scene and renderer), `music.py`, `tim
 - Never show the poet's phone number, email or address, which appear in the source document.
 - Credits: "Thơ: Hồ Đình Bắc" / "Poem by Hồ Đình Bắc" / "Giọng đọc: Hà Hồ".
 - Each recording opens with a short spoken intro written for that poem. Hà Hồ prefers the warm, storytelling kind.
+- Voice: recordings made at home pick up room noise. Clean them with RNNoise (`arnndn`, model `sh.rnnn`; see `ve-di-thu-oi/README.md`) before mixing.
 - Music: sáo trúc by default, as Hà Hồ chose. Other styles are đàn tranh, piano, and a temple bell for poems set at a pagoda.
 
 ## Scenes used so far (pick something different next time)

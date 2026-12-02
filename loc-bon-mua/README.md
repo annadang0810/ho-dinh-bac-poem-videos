@@ -46,9 +46,11 @@ Lộc bốn mùa em có cả trong anh.
 
 The recording is noisy (room noise around -45 dB), so the pauses were found on speech-band energy (250–3500 Hz). The four lines start at 22.4, 25.7, 29.2 and 33.2 s in the recording. The whole recording [0.3, 38.0] s is kept and starts at video t = 0.8 s.
 
+**Noise:** Hà Hồ heard too much background noise in the first version. The voice is now cleaned with RNNoise (`arnndn`, model `sh.rnnn`, downloaded from https://raw.githubusercontent.com/GregorR/rnnoise-models/master/somnolent-hogwash-2018-09-01/sh.rnnn and not committed), then a light FFT denoise and a soft gate. Noise in the pauses dropped from about -24 dB to below -50 dB.
+
 ```bash
 python3 music.py music.wav sao
-ffmpeg -i voice.m4a -af "atrim=0.3:38.0,asetpts=N/SR/TB,afade=t=in:d=0.2,highpass=f=90,afftdn=nf=-25:nt=w,acompressor=threshold=-24dB:ratio=3:attack=10:release=200,loudnorm=I=-16:TP=-1.5:LRA=11,adelay=800:all=1,aresample=44100,aformat=channel_layouts=stereo" voice_clean.wav
+ffmpeg -i voice.m4a -af "atrim=0.3:38.0,asetpts=N/SR/TB,afade=t=in:d=0.2,highpass=f=100,lowpass=f=7500,arnndn=m=sh.rnnn:mix=1,afftdn=nf=-30:nr=10,agate=threshold=0.02:ratio=4:attack=5:release=250:range=0.1,acompressor=threshold=-24dB:ratio=3:attack=10:release=200,loudnorm=I=-16:TP=-1.5:LRA=11,adelay=800:all=1,aresample=44100,aformat=channel_layouts=stereo" voice_clean.wav
 for r in "0 11.83 p1" "11.83 23.66 p2" "23.66 35.49 p3" "35.49 47.3 p4"; do set -- $r; python3 silk.py full $1 $2 $3.mp4 & done; wait
 printf "file '%s'\n" p1.mp4 p2.mp4 p3.mp4 p4.mp4 > list.txt
 ffmpeg -f concat -i list.txt -i voice_clean.wav -i music.wav -filter_complex "[1:a][2:a]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 160k -movflags +faststart loc-bon-mua.mp4
