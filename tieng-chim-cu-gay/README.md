@@ -62,9 +62,9 @@ Sổ lồng vẫn quyết tìm đường bay xa.
 
 ## Scene
 
-There are two places, cross-faded with the poem. The village is the lifelike scene of `../chi-bon-mua-troi/silk.py`, which this script loads as a library; the city is new.
+There are two places, cross-faded with the poem, and both are new. Hà Hồ asked for illustrations that look different from the earlier videos, so the countryside is no longer the shared village scene. `../chi-bon-mua-troi/silk.py` is loaded only for the shared text, silk-texture and seal helpers.
 
-- **Stanza 1 (the countryside it never knew):** ripe golden rice, gold leaves and a boat drifting downstream. The autumn wind blows leaves on "heo may", and a moon appears among the clouds on "đàn mây trăng".
+- **Stanza 1 (the countryside it never knew):** open golden rice fields to the horizon and a winding river that mirrors the sky, with a boat drifting downstream. A grassy dike road runs along the river with a lone tree on it, harvesters in nón lá bend over the rice, and rice heads sway in the foreground. Storks fly across the fields, autumn leaves blow on "heo may", and a moon appears on "đàn mây trăng".
 - **Stanzas 2–3 (the city):** high-rise blocks, balconies with air-conditioner units and pot plants, tangled power lines, and a bird cage hanging from a bracket. Inside is the turtle dove (grey-brown, pink breast, black collar dotted with white), which preens on "thẫn thờ rỉa lông". Evening falls and the windows light up.
 - **Stanza 4:** on "Đâu còn thấy cảnh bình minh / Trải trên đồng rộng" the scene dissolves to the fields at dawn, then back to the cage. On "Sổ lồng vẫn quyết tìm đường bay xa" the door swings open and the dove flies out over the city, and the scene dissolves to the countryside as it flies away.
 - **Music:** sáo trúc.
