@@ -61,8 +61,8 @@ Ngày lại ngày hò hẹn cứ mãi xa.
 | 7 | winding path and pine | slow, warm late light |
 | 8 | yellow and red trees under a cloudless sky | soft purple |
 | 9 | ducks asleep by the pond (cropped to cut out a golf sign) | |
-| 10 | long path under grey clouds | |
+| 10 | two birds high in a blue sky (chim-bay-2) | |
 | 11 | willow pond | sparkles on the water |
-| 12 | wide sky over the trees | a skein of geese flying away to the horizon |
+| 12 | a flock of birds over golden cypress tops (chim-bay-3), to the end | |
 
 Music: sáo trúc. Clean the recording with RNNoise as in `ve-di-thu-oi/README.md`.

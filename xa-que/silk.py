@@ -52,7 +52,8 @@ FLAT = [t for st in LN for t in st]                     # all 14 line start time
 CROP = {"co-lau-2": (189, 0, 1134), "troi-may-chim": (189, 0, 1134), "cay-vang-troi-xanh": (150, 0, 1134),
         "co-lau-1": (189, 0, 1134), "ngong-tren-co": (300, 0, 1134), "cay-cam-doi": (330, 0, 922),
         "duong-cay-thong": (378, 0, 1134), "cay-vang-cay-do": (300, 0, 1134), "vit-ngu-ven-ho": (0, 238, 1000),
-        "duong-may-xam": (380, 0, 1134), "lieu-ho": (250, 0, 1134), "troi-may": (380, 0, 1134)}
+        "duong-may-xam": (380, 0, 1134), "lieu-ho": (250, 0, 1134), "troi-may": (380, 0, 1134),
+        "chim-bay-3": (189, 0, 1134), "chim-bay-2": (189, 0, 1134)}
 ZOOM = 1.12
 def load(name):
     im = Image.open(os.path.join(PHOTOS, name + ".jpg")).convert("RGB")
@@ -70,7 +71,7 @@ def kenburns(name, u, direction=1):
 # one photo per line (the title card plays over the first two)
 LINE_PHOTO = ["co-lau-2", "troi-may-chim", "cay-vang-troi-xanh", "co-lau-1",
               "ngong-tren-co", "cay-cam-doi", "duong-cay-thong", "cay-vang-cay-do",
-              "vit-ngu-ven-ho", "duong-may-xam", "lieu-ho", "troi-may"]
+              "vit-ngu-ven-ho", "chim-bay-2", "lieu-ho", "chim-bay-3"]
 FADE = 1.0
 SHOTS = [("cay-cam-doi", 0.0, FLAT[0] - 0.6, 1)]
 for i, name in enumerate(LINE_PHOTO):
@@ -165,7 +166,7 @@ def frame_at(t):
             dsp.ellipse([x - r * 3, y - r * 0.4, x + r * 3, y + r * 0.4], fill=int(200 * math.sin(math.pi * ph)))
         over(fr, C(255, 252, 236), A(sp, 1.2) * 0.6 * wv)
     # line 12 and the end: a skein of geese flying away to the far horizon
-    gs = env(t, L(11) - 0.3, DUR + 5, 1.5, 1)
+    gs = 0.0   # the real birds in her photo fly away instead of drawn geese
     if gs > 0:
         u = (t - L(11) + 0.3) / max(1.0, DUR - L(11))
         m = Lm(); dg = ImageDraw.Draw(m)
