@@ -1,0 +1,36 @@
+{
+ "_note": "voice: Hà Hồ recording (Lộc bốn mùa); kept [0.3, 38.0] placed at video t=0.8; noisy recording, pauses found on speech-band energy",
+ "title": [
+  0.5,
+  21.6
+ ],
+ "lines": [
+  [
+   22.6,
+   25.86,
+   29.38,
+   33.44
+  ]
+ ],
+ "stanza_end": [
+  39.4
+ ],
+ "end": [
+  39.8,
+  46.8
+ ],
+ "dur": 47.3,
+ "voice_cuts": [
+  [
+   0.3,
+   38.0
+  ]
+ ],
+ "voice_at": 0.8,
+ "voice_spans": [
+  [
+   1.1,
+   36.9
+  ]
+ ]
+}
