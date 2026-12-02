@@ -1,0 +1,55 @@
+{
+ "_note": "voice: Hà Hồ recording (Về đi thu ơi); kept [0.3, 67.6] placed at video t=0.8; line starts fitted by syllable count and snapped to speech-band energy dips",
+ "title": [
+  0.5,
+  20.54
+ ],
+ "lines": [
+  [
+   21.54,
+   24.95,
+   27.69,
+   30.57
+  ],
+  [
+   34.03,
+   36.83,
+   40.23,
+   43.17
+  ],
+  [
+   48.56,
+   51.39,
+   54.91,
+   57.55
+  ],
+  [
+   60.8,
+   63.65
+  ]
+ ],
+ "stanza_end": [
+  33.63,
+  48.16,
+  60.4,
+  70.14
+ ],
+ "end": [
+  70.54,
+  77.54
+ ],
+ "dur": 78.04,
+ "voice_cuts": [
+  [
+   0.3,
+   67.6
+  ]
+ ],
+ "voice_at": 0.8,
+ "voice_spans": [
+  [
+   1.08,
+   67.14
+  ]
+ ]
+}

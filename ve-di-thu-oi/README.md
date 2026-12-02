@@ -54,4 +54,12 @@ The music is sáo trúc. Text sits on a soft paper band at the top, as in `loc-b
 
 ## Render
 
-Write `timing.json` from the recording (as in the other poems; the stanzas list 4, 4, 4 and 2 line times), then run `python3 music.py music.wav sao`, the 4-part `silk.py full` render, and the final mix.
+`timing.json` holds the line start times from Hà Hồ's recording. She read most lines without long pauses, so each line start was fitted by syllable count (6 or 8 per line) within each block of speech and then snapped to the nearest dip in speech-band energy (250–3500 Hz). Almost every expected boundary landed within 0.2 s of a dip. The recording is not in the repo. It is trimmed to [0.3, 67.6] s and starts at video t = 0.8 s.
+
+```bash
+python3 music.py music.wav sao
+ffmpeg -i voice.m4a -af "atrim=0.3:67.6,asetpts=N/SR/TB,afade=t=in:d=0.2,highpass=f=90,afftdn=nf=-25:nt=w,acompressor=threshold=-24dB:ratio=3:attack=10:release=200,loudnorm=I=-16:TP=-1.5:LRA=11,adelay=800:all=1,aresample=44100,aformat=channel_layouts=stereo" voice_clean.wav
+for r in "0 19.51 p1" "19.51 39.02 p2" "39.02 58.53 p3" "58.53 78.04 p4"; do set -- $r; python3 silk.py full $1 $2 $3.mp4 & done; wait
+printf "file '%s'\n" p1.mp4 p2.mp4 p3.mp4 p4.mp4 > list.txt
+ffmpeg -f concat -i list.txt -i voice_clean.wav -i music.wav -filter_complex "[1:a][2:a]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 160k -movflags +faststart ve-di-thu-oi.mp4
+```
