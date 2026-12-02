@@ -2,7 +2,7 @@
 
 Illustrated, bilingual (Vietnamese + English) videos of poems by Hồ Đình Bắc, read by Hà Hồ, for Facebook Reels, the "Thơ Hồ Đình Bắc" fanpage and YouTube Shorts (1080×1920, 30 fps). Pictures are drawn by code, or come from photos the family took themselves (kept privately, not committed). Music is synthesized. Nothing is taken from the internet, so there are no copyright claims.
 
-Each folder holds one poem: `silk.py` (the scene and renderer), `music.py`, `timing.json` (line times from the recording) and a `README.md` with the poem, the English subtitles, the recording script and the render steps. Finished videos are kept on the `video-files` branch, not on `main`.
+Each folder holds one poem: `silk.py` (the scene and renderer), `music.py`, `timing.json` (line times from the recording) and a `README.md` with the poem, the English subtitles, the recording script and the render steps. Finished videos are kept on the `video-files` branch, not on `main`. Family photos live in the git-ignored `photo-library/` folder (and per-poem `photos/` folders) and are never committed.
 
 ## House rules
 
@@ -29,5 +29,6 @@ Each folder holds one poem: `silk.py` (the scene and renderer), `music.py`, `tim
 | Tiếng chim cu gáy | `tieng-chim-cu-gay/` | high-rise city with a bird cage; open rice fields, dike road, winding river |
 | Lộc bốn mùa | `loc-bon-mua/` | **Hà Hồ's own photos**: daisies, hydrangeas, chrysanthemums, autumn tree; collage at the end |
 | Về đi thu ơi | `ve-di-thu-oi/` | **Hà Hồ's own photos**: autumn park paths, crape myrtles, willow pond, big sky; moon, purple dusk, Ngâu rain, magpie bridge |
+| Xa quê | `xa-que/` | **Hà Hồ's own photos** (in `photo-library/`): pampas grass, geese, ducks by the pond, golden and red trees; sun, moon, purple dusk, geese flying away |
 
 The village base (house, old tree, bamboo, fields) has been used four times already. New poems should use other settings: the sea and fishing boats, a ferry landing, a mountain village, a festival, a lotus pond, a market town, a school, the city, and so on.
